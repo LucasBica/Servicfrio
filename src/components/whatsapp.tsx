@@ -1,4 +1,4 @@
-export const whatsappUrl = "https://wa.me/5491144445555";
+export const whatsappUrl = "https://wa.me/5491162031023";
 
 export function openWhatsApp() {
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
@@ -6,9 +6,11 @@ export function openWhatsApp() {
 
 export function WhatsAppIcon({ className }: { className?: string }) {
   return (
-    <svg aria-hidden="true" className={className} fill="currentColor" viewBox="0 0 32 32">
-      <path d="M19.11 17.38c-.29-.15-1.72-.85-1.99-.95-.27-.1-.47-.15-.67.15-.2.29-.77.95-.94 1.14-.17.2-.35.22-.64.07-.29-.15-1.24-.46-2.36-1.46-.87-.78-1.46-1.74-1.63-2.03-.17-.29-.02-.45.13-.6.13-.13.29-.35.44-.52.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.1 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.72-.7 1.96-1.39.24-.68.24-1.27.17-1.39-.07-.12-.27-.2-.56-.35Z" />
-      <path d="M16.02 3C8.84 3 3 8.84 3 16.02c0 2.3.6 4.55 1.75 6.53L3 29l6.61-1.73a13 13 0 0 0 6.4 1.63h.01C23.2 28.9 29 23.06 29 15.88 29 8.78 23.16 3 16.02 3Zm0 23.68h-.01a10.8 10.8 0 0 1-5.5-1.51l-.39-.23-3.92 1.03 1.05-3.82-.25-.39a10.78 10.78 0 1 1 9.02 4.92Z" />
-    </svg>
+    <img
+      alt=""
+      aria-hidden="true"
+      className={className}
+      src="/Print_Glyph_White_CMYK_2026.svg"
+    />
   );
 }
