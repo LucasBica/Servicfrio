@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+@import '@heroui/styles';
+
+:root {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  background: #f7f7fb;
+  color: #111827;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
