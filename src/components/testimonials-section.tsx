@@ -5,21 +5,20 @@ import { Card } from "@heroui/react";
 const testimonials = [
   {
     review:
-      "Nos resolvieron una falla en plena temporada y dejaron todo funcionando el mismo día. Fueron claros con el presupuesto y muy prolijos para trabajar.",
+      "Se nos paró la cámara de congelado un domingo y la mercadería estaba en riesgo. Vinieron rápido, diagnosticaron bien y dejaron todo funcionando el mismo día.",
     name: "Matías Fernández",
-    role: "Dueño de Heladería Grido",
+    role: "Dueño de heladería en Villa Tesei",
   },
   {
     review:
-      "Trabajamos con cámaras frigoríficas todos los días y necesitábamos alguien confiable. Servicfrio cumple, responde rápido y mantiene los equipos al día.",
+      "En la industria cárnica no podemos darnos el lujo de quedarnos sin frío. Servicfrio responde con urgencia y conoce bien cámaras y equipos industriales.",
     name: "Carolina Pereyra",
-    role: "Encargada de almacén gastronómico",
+    role: "Encargada de planta frigorífica",
   },
   {
-    review:
-      "Vinieron a revisar las exhibidoras, explicaron el problema sin vueltas y lo solucionaron. Desde entonces hacemos el mantenimiento preventivo con ellos.",
+    review: "Nos arreglaron un chiller y después también el rack. Claros con el presupuesto, prolijos y siempre disponibles cuando hay una emergencia.",
     name: "Sergio Alvarez",
-    role: "Propietario de minimercado",
+    role: "Propietario de comercio gastronómico",
   },
 ];
 
@@ -28,19 +27,12 @@ export function TestimonialsSection() {
     <section className="scroll-mt-24 bg-slate-50 px-6 py-24" id="testimonios">
       <div className="mx-auto max-w-7xl">
         <div className="max-w-2xl">
-          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-blue-600">
-            Testimonios
-          </p>
-          <h2 className="mt-4 text-4xl font-bold tracking-tight text-slate-950">
-            Clientes que confían en Servicfrio
-          </h2>
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-blue-600">Testimonios</p>
+          <h2 className="mt-4 text-4xl font-bold tracking-tight text-slate-950">Comercios que nos llaman cuando el frío no puede esperar</h2>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {testimonials.map((testimonial) => (
-            <Card
-              className="border border-slate-200 bg-white p-6 shadow-sm"
-              key={testimonial.name}
-            >
+            <Card className="border border-slate-200 bg-white p-6 shadow-sm" key={testimonial.name}>
               <Card.Content className="space-y-5">
                 <p className="text-xl tracking-wide text-amber-400" aria-label="5 estrellas">
                   ★★★★★
