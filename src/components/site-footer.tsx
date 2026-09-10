@@ -4,7 +4,7 @@ import { Link } from "@heroui/react";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-slate-200 bg-[#0866B8] px-6 py-8 text-center text-sm text-slate-300">
+    <footer className="border-t border-slate-200 bg-[#011023] px-6 py-8 text-center text-sm text-slate-300">
       <p>Servicfrio © 2026</p>
       <p className="mt-2 text-slate-200">Servicio técnico de cámaras frigoríficas en Hurlingham y alrededores</p>
       <p className="mt-2">

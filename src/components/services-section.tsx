@@ -25,7 +25,7 @@ export function ServicesSection() {
             ))}
           </ul>
         </div>
-        <img alt="Cámara frigorífica comercial" className="h-[420px] w-full rounded-3xl object-cover shadow-2xl" src="/2.jpg" />
+        <img alt="Cámara frigorífica comercial" className="h-[420px] w-full rounded-3xl object-cover shadow-2xl" src="/2.png" />
       </div>
     </section>
   );
